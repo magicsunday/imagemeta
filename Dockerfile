@@ -1,4 +1,4 @@
-FROM php:8.4-cli-alpine
+FROM php:8.4-cli-alpine@sha256:d64c04fbee7a93c48226fe40380b5e121856d90739dadb7c74574f9995338700
 
 RUN apk add --no-cache \
     bash \
